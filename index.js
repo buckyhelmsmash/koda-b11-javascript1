@@ -1,10 +1,12 @@
-function circleArea(radius) {
-  return 3.14 * radius * radius;
+const circle = {
+  radius: 7,
+  getArea: function () {
+    return 3.14 * this.radius * this.radius;
+  },
+  getCircumference: function () {
+    return 2 * 3.14 * this.radius;
+  }
 }
 
-function circleCircumference(radius) {
-  return 2 * 3.14 * radius;
-}
-
-console.log("Area: ", circleArea(7))
-console.log("Circumference: ", circleCircumference(7))
+console.log("Area: ", circle.getArea())
+console.log("Circumference: ", circle.getCircumference())
