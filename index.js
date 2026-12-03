@@ -1,5 +1,5 @@
 const circle = {
-  radius: 7,
+  radius: 6,
   getArea: function () {
     return 3.14 * this.radius * this.radius;
   },
@@ -7,10 +7,13 @@ const circle = {
     return 2 * 3.14 * this.radius;
   },
   printAreaCirucumference: function () {
-    console.log("Area: ", this.getArea())
-    console.log("Circumference: ", this.getCircumference())
+    console.log(`Area of circle with radius ${this.radius} : `, this.getArea())
+    console.log(`Circumference of circle with radius ${this.radius}: `, this.getCircumference())
   }
 }
 
-
+circle.printAreaCirucumference()
+circle.radius = 7
+circle.printAreaCirucumference()
+circle.radius = 9
 circle.printAreaCirucumference()
