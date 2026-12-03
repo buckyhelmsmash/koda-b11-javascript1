@@ -46,6 +46,7 @@ Method can also referencing a property of it's own object by using sytnax ***thi
 
 To call a method just like we call a function
 
-`circle.getArea()
+```
+circle.getArea()
 circle.getCircumference()
-`
+````
