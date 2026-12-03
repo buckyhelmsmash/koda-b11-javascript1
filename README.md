@@ -30,7 +30,8 @@ In Javascript an Object can have many attributes, if the attribute value is a fu
 
 *Example an object of a Cirlce has property radius, and methods to get it's own area and circumference*
 
-`const circle = {
+```
+const circle = {
   radius: 7,
   getArea: function () {
     return 3.14 * this.radius * this.radius;
@@ -38,7 +39,8 @@ In Javascript an Object can have many attributes, if the attribute value is a fu
   getCircumference: function () {
     return 2 * 3.14 * this.radius;
   }
-}`
+}
+```
 
 Method can also referencing a property of it's own object by using sytnax ***this***
 
