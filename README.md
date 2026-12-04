@@ -16,6 +16,18 @@
 5. If no, the number is odd
 6. End
 
+# Flowchart
+
+```mermaid
+flowchart TD
+    A([Start]) --> B[/Input number/]
+    B --> C{"number % 2 == 0"}
+    C -->|Yes| D[/Display "the number is even"/]
+    C -->|No| E[/Display "the number is odd"/]
+    D --> F([End])
+    E --> F
+```
+
 # Algorithm to calculate the area and circumference of a circle
 
 1. Start
