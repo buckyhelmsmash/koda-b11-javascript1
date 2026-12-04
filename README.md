@@ -7,6 +7,15 @@
 5. Pour the tea from glass (x) into glass (b), the glass that first held the coffee
 6. End
 
+# Algorithm to check if the number is odd or even
+
+1. Start
+2. Input a number
+3. Check if the remainder of the number divided by 2 is 0
+4. If yes, then the number is even
+5. If no, the number is odd
+6. End
+
 # Circle area and circumference
 
 ```mermaid
