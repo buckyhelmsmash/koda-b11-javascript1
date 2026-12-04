@@ -16,7 +16,7 @@
 5. If no, the number is odd
 6. End
 
-# Flowchart
+# Flowchart check if the number is odd or even
 
 ```mermaid
 flowchart TD
