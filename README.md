@@ -1,3 +1,12 @@
+# Algorithm to swap liquid between two glasses
+
+1. Start
+2. Prepare an empty glass (x) as a spare glass
+3. Pour the tea from glass (a) into glass (x)
+4. Pour the coffee from glass (b) into glass (a), the glass that first held the tea
+5. Pour the tea from glass (x) into glass (b), the glass that first held the coffee
+6. End
+
 # Circle area and circumference
 
 ```mermaid
