@@ -16,6 +16,15 @@
 5. If no, the number is odd
 6. End
 
+# Algorithm to calculate the area and circumference of a circle
+
+1. Start
+2. Input the radius of the circle
+3. Calculate the area with 3.14 * radius * radius
+4. Calculate the circumference with 2 * 3.14 * radius
+5. Display the area and the circumference
+6. End
+
 # Circle area and circumference
 
 ```mermaid
