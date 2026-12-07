@@ -16,6 +16,19 @@
 5. If no, the number is odd
 6. End
 
+# Pseudocode to check if the number is odd or even
+
+```
+START
+  INPUT number
+  IF number MOD 2 = 0 THEN
+    DISPLAY "the number is even"
+  ELSE
+    DISPLAY "the number is odd"
+  END IF
+END
+```
+
 # Flowchart check if the number is odd or even
 
 ```mermaid
@@ -36,6 +49,17 @@ flowchart TD
 4. Calculate the circumference with 2 * 3.14 * radius
 5. Display the area and the circumference
 6. End
+
+# Pseudocode to calculate the area and circumference of a circle
+
+```
+START
+  INPUT radius
+  area = 3.14 * radius * radius
+  circumference = 2 * 3.14 * radius
+  DISPLAY area, circumference
+END
+```
 
 # Circle area and circumference
 
